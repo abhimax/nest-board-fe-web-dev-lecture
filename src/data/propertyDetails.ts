@@ -13,9 +13,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "20,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "22,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r3", name: "Room C", price: "18,000", seatsTotal: 3, seatsFree: 1, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "20,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "22,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "18,000",
+        seatsTotal: 3,
+        seatsFree: 1,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -30,8 +51,22 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "18,000", seatsTotal: 3, seatsFree: 2, hasAC: false },
-      { id: "r2", name: "Room B", price: "16,000", seatsTotal: 4, seatsFree: 3, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "18,000",
+        seatsTotal: 3,
+        seatsFree: 2,
+        hasAC: false,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "16,000",
+        seatsTotal: 4,
+        seatsFree: 3,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -46,9 +81,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "24,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "22,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r3", name: "Room C", price: "20,000", seatsTotal: 3, seatsFree: 2, hasAC: true },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "24,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "22,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "20,000",
+        seatsTotal: 3,
+        seatsFree: 2,
+        hasAC: true,
+      },
     ],
   },
   {
@@ -63,9 +119,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "15,000", seatsTotal: 4, seatsFree: 2, hasAC: false },
-      { id: "r2", name: "Room B", price: "14,000", seatsTotal: 4, seatsFree: 2, hasAC: false },
-      { id: "r3", name: "Room C", price: "13,000", seatsTotal: 4, seatsFree: 2, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "15,000",
+        seatsTotal: 4,
+        seatsFree: 2,
+        hasAC: false,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "14,000",
+        seatsTotal: 4,
+        seatsFree: 2,
+        hasAC: false,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "13,000",
+        seatsTotal: 4,
+        seatsFree: 2,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -80,9 +157,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "28,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "25,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r3", name: "Room C", price: "23,000", seatsTotal: 3, seatsFree: 0, hasAC: true },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "28,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "25,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "23,000",
+        seatsTotal: 3,
+        seatsFree: 0,
+        hasAC: true,
+      },
     ],
   },
   {
@@ -97,9 +195,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "17,000", seatsTotal: 3, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "15,000", seatsTotal: 3, seatsFree: 2, hasAC: false },
-      { id: "r3", name: "Room C", price: "15,000", seatsTotal: 3, seatsFree: 1, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "17,000",
+        seatsTotal: 3,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "15,000",
+        seatsTotal: 3,
+        seatsFree: 2,
+        hasAC: false,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "15,000",
+        seatsTotal: 3,
+        seatsFree: 1,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -114,9 +233,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Deluxe Room", price: "40,000", seatsTotal: 2, seatsFree: 2, hasAC: true },
-      { id: "r2", name: "Studio Suite", price: "35,000", seatsTotal: 4, seatsFree: 3, hasAC: true },
-      { id: "r3", name: "Standard Room", price: "32,000", seatsTotal: 4, seatsFree: 3, hasAC: true },
+      {
+        id: "r1",
+        name: "Deluxe Room",
+        price: "40,000",
+        seatsTotal: 2,
+        seatsFree: 2,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Studio Suite",
+        price: "35,000",
+        seatsTotal: 4,
+        seatsFree: 3,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Standard Room",
+        price: "32,000",
+        seatsTotal: 4,
+        seatsFree: 3,
+        hasAC: true,
+      },
     ],
   },
   {
@@ -131,9 +271,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "35,000", seatsTotal: 4, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "35,000", seatsTotal: 4, seatsFree: 2, hasAC: true },
-      { id: "r3", name: "Room C", price: "25,000", seatsTotal: 4, seatsFree: 1, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "35,000",
+        seatsTotal: 4,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "35,000",
+        seatsTotal: 4,
+        seatsFree: 2,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "25,000",
+        seatsTotal: 4,
+        seatsFree: 1,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -148,9 +309,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "30,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "28,000", seatsTotal: 2, seatsFree: 2, hasAC: true },
-      { id: "r3", name: "Room C", price: "26,000", seatsTotal: 3, seatsFree: 2, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "30,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "28,000",
+        seatsTotal: 2,
+        seatsFree: 2,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "26,000",
+        seatsTotal: 3,
+        seatsFree: 2,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -165,9 +347,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "15,000", seatsTotal: 4, seatsFree: 3, hasAC: false },
-      { id: "r2", name: "Room B", price: "14,000", seatsTotal: 4, seatsFree: 2, hasAC: false },
-      { id: "r3", name: "Room C", price: "12,000", seatsTotal: 4, seatsFree: 2, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "15,000",
+        seatsTotal: 4,
+        seatsFree: 3,
+        hasAC: false,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "14,000",
+        seatsTotal: 4,
+        seatsFree: 2,
+        hasAC: false,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "12,000",
+        seatsTotal: 4,
+        seatsFree: 2,
+        hasAC: false,
+      },
     ],
   },
   {
@@ -182,9 +385,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Junior Suite", price: "45,000", seatsTotal: 2, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Standard Room", price: "40,000", seatsTotal: 3, seatsFree: 2, hasAC: true },
-      { id: "r3", name: "Shared Room", price: "38,000", seatsTotal: 4, seatsFree: 3, hasAC: true },
+      {
+        id: "r1",
+        name: "Junior Suite",
+        price: "45,000",
+        seatsTotal: 2,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Standard Room",
+        price: "40,000",
+        seatsTotal: 3,
+        seatsFree: 2,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Shared Room",
+        price: "38,000",
+        seatsTotal: 4,
+        seatsFree: 3,
+        hasAC: true,
+      },
     ],
   },
   {
@@ -199,9 +423,30 @@ export const propertyDetails: PropertyDetail[] = [
     image:
       "https://images.unsplash.com/photo-1504615755583-2916b52192a3?w=1200&h=500&fit=crop",
     rooms: [
-      { id: "r1", name: "Room A", price: "35,000", seatsTotal: 3, seatsFree: 1, hasAC: true },
-      { id: "r2", name: "Room B", price: "32,000", seatsTotal: 3, seatsFree: 1, hasAC: true },
-      { id: "r3", name: "Room C", price: "30,000", seatsTotal: 3, seatsFree: 1, hasAC: false },
+      {
+        id: "r1",
+        name: "Room A",
+        price: "35,000",
+        seatsTotal: 3,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r2",
+        name: "Room B",
+        price: "32,000",
+        seatsTotal: 3,
+        seatsFree: 1,
+        hasAC: true,
+      },
+      {
+        id: "r3",
+        name: "Room C",
+        price: "30,000",
+        seatsTotal: 3,
+        seatsFree: 1,
+        hasAC: false,
+      },
     ],
   },
 ]

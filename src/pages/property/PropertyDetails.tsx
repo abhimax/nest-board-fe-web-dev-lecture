@@ -1,5 +1,5 @@
 import { useParams } from "react-router"
-import { propertyDetails } from "@/data/propertyDetails"
+import { propertyDetails } from "../../data/propertyDetails"
 import { PropertySection } from "./components/PropertySection"
 import { PropertyInfo } from "./components/PropertyInfo"
 import { RoomList } from "./components/RoomList"
