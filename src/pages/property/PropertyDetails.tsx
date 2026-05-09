@@ -1,13 +1,15 @@
-import { useParams } from "react-router"
+//import { useParams } from "react-router"
 import { propertyDetails } from "@/data/propertyDetails"
 import { PropertySection } from "./components/PropertySection"
 import { PropertyInfo } from "./components/PropertyInfo"
 import { RoomList } from "./components/RoomList"
 
 export function PropertyDetails() {
-  const { id } = useParams<{ id: string }>()
-  const property = propertyDetails.find((p) => p.id === id)
+  const property = propertyDetails[0] // Temporary: Just show the first property for now
+  const id = property.id
 
+  // const { id } = useParams<{ id: string }>()
+  // const property = propertyDetails.find((p) => p.id === id)
   if (!property) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center gap-2">
