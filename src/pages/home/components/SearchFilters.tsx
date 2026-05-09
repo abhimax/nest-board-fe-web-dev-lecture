@@ -10,12 +10,13 @@ import {
 import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
 import type { Property } from "@/types/property"
+import { useUIStore } from "@/stores/uiStore"
 
 type SearchFiltersProps = {
-  readonly searchQuery: string
-  readonly activeCategory: Property["type"] | "All"
-  readonly onSearchChange: (value: string) => void
-  readonly onCategoryChange: (value: Property["type"] | "All") => void
+  // searchQuery: string
+  activeCategory: Property["type"] | "All"
+  //readonly onSearchChange: (value: string) => void
+  onCategoryChange: (value: Property["type"] | "All") => void
 }
 
 interface Category {
@@ -32,11 +33,13 @@ const categories: Category[] = [
 ]
 
 export function SearchFilters({
-  searchQuery,
+  //searchQuery,
   activeCategory,
-  onSearchChange,
+  //onSearchChange,
   onCategoryChange,
 }: SearchFiltersProps) {
+  const searchQuery = useUIStore((state) => state.searchQuery)
+  const setSearchQuery = useUIStore((state) => state.setSearchQuery)
   return (
     <div className="relative z-20 -mt-7 px-4">
       <div className="rounded-2xl bg-white p-8 shadow-xl">
@@ -48,7 +51,7 @@ export function SearchFilters({
               value={searchQuery}
               placeholder="Search by property name or city..."
               className="h-10 rounded-xl border-gray-200 pl-9"
-              onChange={(e) => onSearchChange(e.target.value)}
+              onChange={(e) => setSearchQuery(e.target.value)}
             />
           </div>
           <Button

@@ -1,17 +1,18 @@
 import { useState } from "react"
 import { HeroSection } from "./components/HeroSection"
-// import { properties } from "@/data/properties"
 import { PropertyList } from "./components/PropertyList"
 import { SearchFilters } from "./components/SearchFilters"
 import type { Property } from "@/types/property"
 import { useProperties } from "@/hooks/useProperties"
+import { useUIStore } from "@/stores/uiStore"
 
 export function Home() {
-  const [searchQuery, setSearchQuery] = useState("")
+  // const [searchQuery, setSearchQuery] = useState("")
   const [activeCategory, setActiveCategory] = useState<
     Property["type"] | "All"
-  >("House")
-
+  >("All")
+  const searchQuery = useUIStore((state) => state.searchQuery)
+  //const activeCategory = useUIStore((state) => state.activeCategory)
   const { data: properties = [], isLoading, isError } = useProperties()
   const filterBySearch = (property: Property) => {
     return (
@@ -33,11 +34,16 @@ export function Home() {
     <>
       <HeroSection />
       <SearchFilters
+        activeCategory={activeCategory}
+        onCategoryChange={setActiveCategory}
+      />
+
+      {/* <SearchFilters
         searchQuery={searchQuery}
         activeCategory={activeCategory}
         onSearchChange={setSearchQuery}
         onCategoryChange={setActiveCategory}
-      />
+      /> */}
       {isError && (
         <div className="px-8 py-10 text-red-400">
           Failed to load properties. Please try again.
