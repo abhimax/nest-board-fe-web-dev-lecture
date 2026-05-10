@@ -1,4 +1,4 @@
-import { useState } from "react"
+//import { useState } from "react"
 import { HeroSection } from "./components/HeroSection"
 import { PropertyList } from "./components/PropertyList"
 import { SearchFilters } from "./components/SearchFilters"
@@ -8,11 +8,11 @@ import { useUIStore } from "@/stores/uiStore"
 
 export function Home() {
   // const [searchQuery, setSearchQuery] = useState("")
-  const [activeCategory, setActiveCategory] = useState<
-    Property["type"] | "All"
-  >("All")
+  // const [activeCategory, setActiveCategory] = useState<
+  //   Property["type"] | "All"
+  // >("All")
   const searchQuery = useUIStore((state) => state.searchQuery)
-  //const activeCategory = useUIStore((state) => state.activeCategory)
+  const activeCategory = useUIStore((state) => state.activeCategory)
   const { data: properties = [], isLoading, isError } = useProperties()
   const filterBySearch = (property: Property) => {
     return (
@@ -33,10 +33,7 @@ export function Home() {
   return (
     <>
       <HeroSection />
-      <SearchFilters
-        activeCategory={activeCategory}
-        onCategoryChange={setActiveCategory}
-      />
+      <SearchFilters />
 
       {/* <SearchFilters
         searchQuery={searchQuery}
