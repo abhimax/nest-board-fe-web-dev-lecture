@@ -8,6 +8,7 @@ import { SignIn } from "./pages/Auth/SignIn"
 import { Dashboard } from "./pages/dashboard/Dashboard"
 import { ProtectedRoute } from "./components/auth/ProtectedRoute"
 import { AdminDashboard } from "./pages/admin/AdminDashboard"
+import { AdminProtectedRoute } from "./components/auth/AdminProtectedRoute"
 
 const navLinks: NavbarLink[] = [
   { label: "Explore", to: "/" },
@@ -41,13 +42,13 @@ export function App() {
             }
           />
           <Route
-          path="/admin"
-          element={
-            <ProtectedRoute>
-              <AdminDashboard />
-            </ProtectedRoute>
-          }
-        />
+            path="/admin"
+            element={
+              <AdminProtectedRoute>
+                <AdminDashboard />
+              </AdminProtectedRoute>
+            }
+          />
         </Route>
         <Route path="/sign-in/*" element={<SignIn />} />
       </Routes>
