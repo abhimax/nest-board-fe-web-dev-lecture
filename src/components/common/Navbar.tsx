@@ -67,6 +67,7 @@ export function Navbar({ links }: NavbarProps) {
             </NavLink>
           ) : (
             <UserButton
+              afterSwitchSessionUrl="/sign-in"
               appearance={{
                 elements: {
                   avatarBox: "h-9 w-9",
