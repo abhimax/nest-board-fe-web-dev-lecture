@@ -7,6 +7,7 @@ import { ReactQueryDevtools } from "@tanstack/react-query-devtools"
 import { SignIn } from "./pages/Auth/SignIn"
 import { Dashboard } from "./pages/dashboard/Dashboard"
 import { ProtectedRoute } from "./components/auth/ProtectedRoute"
+import { AdminDashboard } from "./pages/admin/AdminDashboard"
 
 const navLinks: NavbarLink[] = [
   { label: "Explore", to: "/" },
@@ -39,6 +40,14 @@ export function App() {
               </ProtectedRoute>
             }
           />
+          <Route
+          path="/admin"
+          element={
+            <ProtectedRoute>
+              <AdminDashboard />
+            </ProtectedRoute>
+          }
+        />
         </Route>
         <Route path="/sign-in/*" element={<SignIn />} />
       </Routes>
