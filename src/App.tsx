@@ -6,6 +6,7 @@ import { Navbar, type NavbarLink } from "./components/common/Navbar"
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools"
 import { SignIn } from "./pages/Auth/SignIn"
 import { Dashboard } from "./pages/dashboard/Dashboard"
+import { ProtectedRoute } from "./components/auth/ProtectedRoute"
 
 const navLinks: NavbarLink[] = [
   { label: "Explore", to: "/" },
@@ -30,7 +31,14 @@ export function App() {
           <Route path="/" element={<Home />} />
           <Route path="/property-details/:id" element={<PropertyDetails />} />
           <Route path="/map" element={<Map />} />
-          <Route path="/dashboard" element={<Dashboard />} />
+          <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute>
+                <Dashboard />
+              </ProtectedRoute>
+            }
+          />
         </Route>
         <Route path="/sign-in/*" element={<SignIn />} />
       </Routes>
