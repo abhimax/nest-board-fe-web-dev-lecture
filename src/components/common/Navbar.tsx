@@ -12,8 +12,8 @@ type NavbarProps = {
 }
 
 export function Navbar({ links }: NavbarProps) {
-  const { isSignedIn } = useUser()
-
+  const { isSignedIn, user } = useUser()
+  const isAdmin = user?.publicMetadata?.role === "admin"
   return (
     <div className="absolute top-0 right-0 left-0 z-50 px-4 pt-4">
       <nav className="flex items-center justify-between rounded-full bg-orange-500/50 px-5 py-3 backdrop-blur-md">
@@ -46,6 +46,18 @@ export function Navbar({ links }: NavbarProps) {
               {label}
             </NavLink>
           ))}
+          {isAdmin && (
+            <NavLink
+              to="/admin"
+              className={({ isActive }) =>
+                isActive
+                  ? "text-md font-regular rounded-full bg-primary px-4 py-1.5 text-white"
+                  : "text-md font-regular px-4 py-1.5 text-white/70 transition-colors hover:text-white"
+              }
+            >
+              Admin
+            </NavLink>
+          )}
         </div>
 
         {/* Right section */}
