@@ -9,6 +9,7 @@ import { Dashboard } from "./pages/dashboard/Dashboard"
 import { ProtectedRoute } from "./components/auth/ProtectedRoute"
 import { AdminDashboard } from "./pages/admin/AdminDashboard"
 import { AdminProtectedRoute } from "./components/auth/AdminProtectedRoute"
+import { AdminThemeApplier } from "./components/auth/AdminThemeApplier"
 
 const navLinks: NavbarLink[] = [
   { label: "Explore", to: "/" },
@@ -28,31 +29,33 @@ function AppLayout() {
 export function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route element={<AppLayout />}>
-          <Route path="/" element={<Home />} />
-          <Route path="/property-details/:id" element={<PropertyDetails />} />
-          <Route path="/map" element={<Map />} />
-          <Route
-            path="/dashboard"
-            element={
-              <ProtectedRoute>
-                <Dashboard />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path="/admin"
-            element={
-              <AdminProtectedRoute>
-                <AdminDashboard />
-              </AdminProtectedRoute>
-            }
-          />
-        </Route>
-        <Route path="/sign-in/*" element={<SignIn />} />
-      </Routes>
-      <ReactQueryDevtools initialIsOpen={false} />
+      <AdminThemeApplier>
+        <Routes>
+          <Route element={<AppLayout />}>
+            <Route path="/" element={<Home />} />
+            <Route path="/property-details/:id" element={<PropertyDetails />} />
+            <Route path="/map" element={<Map />} />
+            <Route
+              path="/dashboard"
+              element={
+                <ProtectedRoute>
+                  <Dashboard />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/admin"
+              element={
+                <AdminProtectedRoute>
+                  <AdminDashboard />
+                </AdminProtectedRoute>
+              }
+            />
+          </Route>
+          <Route path="/sign-in/*" element={<SignIn />} />
+        </Routes>
+        <ReactQueryDevtools initialIsOpen={false} />
+      </AdminThemeApplier>
     </BrowserRouter>
   )
 }
