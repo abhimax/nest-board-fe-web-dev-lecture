@@ -117,6 +117,12 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+/* After :root / .dark so these tokens win when html has class admin-theme */
+.admin-theme {
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

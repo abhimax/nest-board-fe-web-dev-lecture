@@ -16,7 +16,11 @@ export function Navbar({ links }: NavbarProps) {
   const isAdmin = user?.publicMetadata?.role === "admin"
   return (
     <div className="absolute top-0 right-0 left-0 z-50 px-4 pt-4">
-      <nav className="flex items-center justify-between rounded-full bg-orange-500/50 px-5 py-3 backdrop-blur-md">
+      <nav
+        className={`flex items-center justify-between rounded-full px-5 py-3 ${
+          isAdmin ? "bg-blue-500/50" : "bg-orange-500/50"
+        }`}
+      >
         {/* Logo */}
         <NavLink to="/">
           <div className="flex items-center gap-2">
