@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mv /Users/abhiman/Disk/projects/learning/MF/nest-board-fe-web-dev-lecture/map-mfe /Users/abhiman/Disk/projects/learning/MF/map-mfe && ls /Users/abhiman/Disk/projects/learning/MF/)"
+    ],
+    "additionalDirectories": [
+      "/Users/abhiman/Disk/projects/learning/MF"
+    ]
+  }
+}

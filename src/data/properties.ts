@@ -10,6 +10,8 @@ export const properties: Property[] = [
     rating: 4.8,
     image:
       "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&h=500&fit=crop",
+    lat: 6.8954,
+    lng: 80.7723,
   },
   {
     id: "prop-002",
@@ -20,6 +22,8 @@ export const properties: Property[] = [
     rating: 4.2,
     image:
       "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=400&h=500&fit=crop",
+    lat: 6.9271,
+    lng: 80.1174,
   },
   {
     id: "prop-003",
@@ -30,6 +34,8 @@ export const properties: Property[] = [
     rating: 4.5,
     image:
       "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&h=500&fit=crop",
+    lat: 6.9271,
+    lng: 80.6453,
   },
   {
     id: "prop-004",
@@ -40,6 +46,8 @@ export const properties: Property[] = [
     rating: 4.0,
     image:
       "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=400&h=500&fit=crop",
+    lat: 6.8895,
+    lng: 80.7663,
   },
   {
     id: "prop-005",
@@ -50,6 +58,8 @@ export const properties: Property[] = [
     rating: 4.7,
     image:
       "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=500&fit=crop",
+    lat: 6.8425,
+    lng: 80.7605,
   },
   {
     id: "prop-006",
@@ -60,6 +70,8 @@ export const properties: Property[] = [
     rating: 3.9,
     image:
       "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=500&fit=crop",
+    lat: 6.8706,
+    lng: 80.7733,
   },
   {
     id: "prop-007",
@@ -70,6 +82,8 @@ export const properties: Property[] = [
     rating: 4.9,
     image:
       "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400&h=500&fit=crop",
+    lat: 6.9147,
+    lng: 80.6443,
   },
   {
     id: "prop-008",
@@ -80,6 +94,8 @@ export const properties: Property[] = [
     rating: 4.6,
     image:
       "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=400&h=500&fit=crop",
+    lat: 6.825,
+    lng: 80.7654,
   },
   {
     id: "prop-009",
@@ -90,6 +106,8 @@ export const properties: Property[] = [
     rating: 4.3,
     image:
       "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=500&fit=crop",
+    lat: 6.9339,
+    lng: 80.651,
   },
   {
     id: "prop-010",
@@ -100,6 +118,8 @@ export const properties: Property[] = [
     rating: 4.1,
     image:
       "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&h=500&fit=crop",
+    lat: 6.9183,
+    lng: 80.8008,
   },
   {
     id: "prop-011",
@@ -110,6 +130,8 @@ export const properties: Property[] = [
     rating: 4.8,
     image:
       "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=500&fit=crop",
+    lat: 6.8783,
+    lng: 80.7562,
   },
   {
     id: "prop-012",
@@ -120,5 +142,7 @@ export const properties: Property[] = [
     rating: 4.4,
     image:
       "https://images.unsplash.com/photo-1504615755583-2916b52192a3?w=400&h=500&fit=crop",
+    lat: 6.8967,
+    lng: 80.7758,
   },
 ]

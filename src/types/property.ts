@@ -6,6 +6,8 @@ export type Property = {
   price: string
   rating: number
   image: string
+  lat: number
+  lng: number
 }
 export type Room = {
   id: string

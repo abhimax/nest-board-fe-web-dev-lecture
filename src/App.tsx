@@ -1,8 +1,8 @@
 import { BrowserRouter, Route, Routes, Outlet } from "react-router"
 import { Home } from "./pages/home/Home"
 import { PropertyDetails } from "./pages/property/PropertyDetails"
-import { Map } from "./pages/map/Map"
 import { Navbar, type NavbarLink } from "./components/common/Navbar"
+import { MapRoute } from "./components/common/MapRoute"
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools"
 import { SignIn } from "./pages/Auth/SignIn"
 import { Dashboard } from "./pages/dashboard/Dashboard"
@@ -34,7 +34,7 @@ export function App() {
           <Route element={<AppLayout />}>
             <Route path="/" element={<Home />} />
             <Route path="/property-details/:id" element={<PropertyDetails />} />
-            <Route path="/map" element={<Map />} />
+            <Route path="/map" element={<MapRoute />} />
             <Route
               path="/dashboard"
               element={
